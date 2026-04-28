@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.16)
-project(qcptest LANGUAGES CXX)
+project(qcp-test-app LANGUAGES CXX)
 
 # 1. Настройка Qt для приложения
 find_package(Qt6 COMPONENTS Widgets)
